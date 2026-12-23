@@ -118,7 +118,7 @@ document.getElementById("taskInput").addEventListener(
     function(event) {
         if (event.key === "Enter") {
             addTask();
-        }
+        }<script src="script.js"></script>
     }
 );
 
